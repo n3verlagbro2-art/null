@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="endermans_null"
+version="1.7.1"
+displayName="Enderman's Null"
+authors="Enderman21"
+logoFile="icon.png"
+description="Null warriors from Unstable SMP lore."
+[[dependencies.endermans_null]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.endermans_null]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
